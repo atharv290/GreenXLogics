@@ -1,0 +1,95 @@
+Good thinking — a lot of these are overlapping. If you study smartly, you can cover everything in 5–6 combined topics instead of 10+ questions.
+
+Here’s the clean grouping 👇
+
+✅ 1. Backtracking – Core Theory (covers 3–4 questions)
+
+Prepare this once and you cover:
+
+Explain Backtracking (Q1, Q33)
+Principle of Backtracking
+Control Abstraction + Structure (Q1, Q17)
+Time Analysis
+Compare with Brute Force (Q33)
+
+👉 Study as one answer:
+
+Definition + Working + General Algorithm + Example + Complexity + Comparison
+
+✅ 2. 8-Queen Problem (Major Topic)
+
+Covers:
+
+Explain 8-Queen using Backtracking (Q3)
+State Space Tree + Solutions (Q4)
+Solve 8-Queens using Branch & Bound (Q36)
+
+👉 Prepare in 3 parts:
+
+Problem explanation
+Backtracking solution
+State space tree (very important for exam diagrams)
+Then add 2–3 lines: how Branch & Bound improves it
+✅ 3. 4-Queen Problem (Mini version of 8-Queen)
+
+Covers:
+
+Solve 4-Queen using Backtracking (Q18)
+
+👉 This is just a smaller example of 8-Queen, so:
+
+Prepare 4×4 solution
+Show step-by-step placements
+✅ 4. Knight’s Tour Problem
+
+Covers:
+
+Explain Knight’s Tour using Backtracking (Q34)
+
+👉 Unique topic (no overlap), prepare:
+
+Problem definition
+Algorithm
+One example path
+✅ 5. Branch and Bound – Full Theory
+
+Covers:
+
+Explain Branch and Bound (Q35)
+LC Strategy (Q19)
+Challenges in large problems (Q20)
+
+👉 Combine into one answer:
+
+Definition
+Types (FIFO, LIFO, LC/Least Cost)
+Working
+Advantages
+Challenges
+✅ 6. 0/1 Knapsack using Branch and Bound
+
+Covers:
+
+Solve Knapsack (Q2)
+
+👉 Separate numerical-type question:
+
+State space tree
+Bound calculation
+Optimal selection
+🔥 Final Smart Study Plan
+
+Instead of 10+ questions → prepare ONLY 6 topics:
+
+Backtracking (theory + structure + comparison)
+8-Queen (full + tree + B&B link)
+4-Queen (example)
+Knight’s Tour
+Branch & Bound (full theory + LC + challenges)
+0/1 Knapsack (numerical)
+💡 Pro Tip (important for viva/exam)
+Backtracking + Branch & Bound = MOST IMPORTANT
+Always draw:
+State space tree
+Board diagrams (queens / knight)
+Learn one general pseudocode → reuse everywhere
